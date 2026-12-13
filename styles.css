@@ -309,6 +309,7 @@ h2.display {
   border-top: 1px solid var(--line);
 }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.site-footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .site-footer a { color: var(--muted); }
 
 .policy { padding: 48px 0 80px; }
