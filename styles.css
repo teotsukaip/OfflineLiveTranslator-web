@@ -140,7 +140,7 @@ h1 {
 
 .band {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
   margin: 28px auto 10px;
 }
@@ -175,6 +175,12 @@ h2.display {
 }
 .section-lead { margin: 0 0 28px; max-width: 40em; color: var(--muted); }
 
+.phones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin: 0 0 48px;
+}
 .feature {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -204,6 +210,9 @@ h2.display {
   margin-inline: auto;
   border-radius: 28px;
 }
+.shot.wide {
+  margin: 0 0 8px;
+}
 .shot figcaption {
   margin-top: 8px;
   color: var(--faint);
@@ -212,16 +221,28 @@ h2.display {
 
 .scene-row {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1fr 1fr;
   gap: 14px;
+  margin: 8px 0 48px;
 }
-.scene-row img, .pair img {
+.scene-row img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
   border-radius: 18px;
 }
-.pair { display: grid; gap: 14px; }
+
+.note {
+  margin: 0 0 36px;
+  padding: 24px 24px 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+}
+.note h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.note p { margin: 0; color: var(--muted); }
 
 .uses {
   display: grid;
@@ -328,12 +349,20 @@ h2.display {
 
 @media (max-width: 860px) {
   .hero { padding-top: 36px; }
-  .hero-grid, .feature, .feature.reverse, .band, .scene-row, .uses, .privacy-tease {
+  .hero-grid, .feature, .feature.reverse, .band, .phones, .scene-row, .uses, .privacy-tease {
     grid-template-columns: 1fr;
     direction: ltr;
   }
   .privacy-tease { text-align: left; }
-  .site-header { padding-inline: 16px; }
+  .site-header {
+    flex-wrap: wrap;
+    padding-inline: 16px;
+  }
+  .brand { white-space: nowrap; }
+  .site-header nav {
+    width: 100%;
+    gap: 14px;
+  }
   .wrap { width: min(var(--max), calc(100% - 32px)); }
   section { padding: 48px 0; }
 }
