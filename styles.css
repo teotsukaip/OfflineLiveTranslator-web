@@ -82,7 +82,17 @@ a { color: inherit; }
 .site-header nav a[aria-current="page"],
 .site-header nav a:hover { color: white; }
 
-.hero { padding: 72px 0 32px; }
+.promo-banner {
+  margin: 0;
+  background: #050814;
+}
+.promo-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero { padding: 56px 0 32px; }
 .hero-grid {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -131,6 +141,8 @@ h1 {
   width: 100%;
   border-radius: 22px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
 }
 .hero-caption {
   margin: 10px 0 0;
@@ -348,7 +360,8 @@ h2.display {
 .policy a { color: var(--blue-2); }
 
 @media (max-width: 860px) {
-  .hero { padding-top: 36px; }
+  .hero { padding-top: 28px; }
+  .hero-visual { display: none; }
   .hero-grid, .feature, .feature.reverse, .band, .phones, .scene-row, .uses, .privacy-tease {
     grid-template-columns: 1fr;
     direction: ltr;
